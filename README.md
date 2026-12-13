@@ -25,7 +25,7 @@
 | Area | Verified Background &amp; Value Delivered |
 | :--- | :--- |
 | **Education &amp; Honors** | **B.Sc. Computer Science**, Islamic University of Madinah (**Dec 2026** &middot; **Second Class Honors** &middot; **GPA: 4.62 / 5.00**), backed by **16 technical certificates** (`KAUST Academy`, `DeepLearning.AI`, `IBM`, `University of Michigan`, `Asaqefah & AWS`). |
-| **Industry &amp; R&amp;D Experience** | **Research &amp; Innovation Consultant** (Islamic University Institute of Research &amp; Consulting Studies, Jul 2026–Present) and **Software Engineering Intern** (Asaqefah SandBox with AWS, Jun–Jul 2026). |
+| **Industry &amp; R&amp;D Experience** | **Research &amp; Innovation Consultant** (Islamic University Institute of Research &amp; Consulting Studies, Jul 2026–Nov 2026) and **Software Engineering Intern** (Asaqefah SandBox with AWS, Jun–Jul 2026). |
 | **Engineering Scope** | Delivered **13 public production &amp; showcase systems** across **Saudi enterprise HR/Payroll ERP (`GOSI`, `WPS`)**, **university research governance (`RLS`, `pgvector`)**, **approval-first Agentic AI (`Electron`, `MCP`)**, **ZATCA/PDPL SaaS**, and **client-side ONNX Computer Vision**. |
 | **Target Roles** | **Software Engineer** (Full-Stack / Backend `TypeScript`, `Python`, `Go`) &middot; **AI Systems Engineer** (Agentic Runtimes, RAG, Applied CV). |
 
