@@ -4,7 +4,7 @@
 
 ### Software &amp; AI Systems Engineer &middot; Full-Stack Platforms, Agentic AI &amp; Applied Computer Vision
 
-**B.Sc. Computer Science (December 2026 &middot; Second Class Honors &middot; GPA 4.62 / 5.00)** &middot; **Madinah, Saudi Arabia** &middot; **Open to Full-Time SWE &amp; AI Engineering Roles**
+**B.Sc. Computer Science (December 2026 &middot; Second Class Honors &middot; GPA 4.63 / 5.00)** &middot; **Madinah, Saudi Arabia** &middot; **Open to Full-Time SWE &amp; AI Engineering Roles**
 
 <p>
   <a href="https://abdulqader-alshihabi.github.io/me/cv.pdf"><img src="https://img.shields.io/badge/DOWNLOAD_CV-PDF_Resume-0F766E?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV"/></a>
@@ -24,7 +24,7 @@
 
 | Area | Verified Background &amp; Value Delivered |
 | :--- | :--- |
-| **Education &amp; Honors** | **B.Sc. Computer Science**, Islamic University of Madinah (**Dec 2026** &middot; **Second Class Honors** &middot; **GPA: 4.62 / 5.00**), backed by **16 technical certificates** (`KAUST Academy`, `DeepLearning.AI`, `IBM`, `University of Michigan`, `Asaqefah & AWS`). |
+| **Education &amp; Honors** | **B.Sc. Computer Science**, Islamic University of Madinah (**Dec 2026** &middot; **Second Class Honors** &middot; **GPA: 4.63 / 5.00**), backed by **16 technical certificates** (`KAUST Academy`, `DeepLearning.AI`, `IBM`, `University of Michigan`, `Asaqefah & AWS`). |
 | **Industry &amp; R&amp;D Experience** | **Research &amp; Innovation Consultant** (Islamic University Institute of Research &amp; Consulting Studies, Jul 2026–Nov 2026) and **Software Engineering Intern** (Asaqefah SandBox with AWS, Jun–Jul 2026). |
 | **Engineering Scope** | Delivered **13 public production &amp; showcase systems** across **Saudi enterprise HR/Payroll ERP (`GOSI`, `WPS`)**, **university research governance (`RLS`, `pgvector`)**, **approval-first Agentic AI (`Electron`, `MCP`)**, **ZATCA/PDPL SaaS**, and **client-side ONNX Computer Vision**. |
 | **Target Roles** | **Software Engineer** (Full-Stack / Backend `TypeScript`, `Python`, `Go`) &middot; **AI Systems Engineer** (Agentic Runtimes, RAG, Applied CV). |
