@@ -26,8 +26,8 @@
 | :--- | :--- |
 | **Education &amp; Honors** | **B.Sc. Computer Science**, Islamic University of Madinah (**Dec 2026** &middot; **Second Class Honors** &middot; **GPA: 4.63 / 5.00**), backed by **15 technical certificates** (`KAUST Academy`, `DeepLearning.AI`, `IBM`, `University of Michigan`, `Asaqefah & AWS`). |
 | **Industry &amp; R&amp;D Experience** | **Research &amp; Innovation Consultant** (Islamic University Institute of Research &amp; Consulting Studies, Jul 2026–Nov 2026) and **Software Engineering Intern** (Asaqefah SandBox with AWS, Jun–Jul 2026). |
-| **Engineering Scope** | Delivered **13 public production &amp; showcase systems** across **Saudi enterprise HR/Payroll ERP (`GOSI`, `WPS`)**, **university research governance (`RLS`, `pgvector`)**, **approval-first Agentic AI (`Electron`, `MCP`)**, **ZATCA/PDPL SaaS**, and **client-side ONNX Computer Vision**. |
-| **Target Roles** | **Software Engineer** (Full-Stack / Backend `TypeScript`, `Python`, `Go`) &middot; **AI Systems Engineer** (Agentic Runtimes, RAG, Applied CV). |
+| **Engineering Scope** | Delivered **15 public production &amp; showcase systems** across **Saudi enterprise HR/Payroll ERP (`GOSI`, `WPS`)**, **university research governance (`RLS`, `pgvector`)**, **institutional &amp; consumer Flutter mobile apps (`10 Qira'at`, `GLSL 460`)**, **approval-first Agentic AI (`Electron`, `MCP`)**, **ZATCA/PDPL SaaS**, and **client-side ONNX Computer Vision**. |
+| **Target Roles** | **Software Engineer** (Full-Stack, Web &amp; Mobile `Flutter`) &middot; **AI / ML Engineer** &middot; **Data Analyst &amp; Data Analysis Specialist**. |
 
 ---
 
@@ -58,11 +58,13 @@
 | **Bone Fracture Classifier** | `EfficientNet-B0` (`4.02M`), `15.34 MiB` ONNX (`7.75e-7` diff) | Post-EXIF deduplication purged **288 duplicates &amp; 124 label conflicts** (`1,398` clean X-rays) &middot; **49.07% test acc** (`0.465` macro-F1, `95% CI`) | [Live Viewer](https://abdulqader-alshihabi.github.io/Bone-Fracture-Classifier/) &middot; [Repo](https://github.com/Abdulqader-Alshihabi/Bone-Fracture-Classifier) |
 | **LensVector CLIP Search** | `OpenAI CLIP ViT-B/32 (q8)`, `512`-d `Float32Array` Matrix | `3.91 MiB` zero-DB vector index (`2,000` images) &middot; **`27.1%` Precision@5 / `59.0%` Hit@5** (`22.6x` lift over RGB baseline) &middot; Web Worker `q8` parity | [Live Search](https://abdulqader-alshihabi.github.io/Visual-Similarity-Search/) &middot; [Repo](https://github.com/Abdulqader-Alshihabi/Visual-Similarity-Search) |
 
-### Interactive 3D WebGL, LMS &amp; Desktop Systems
+### Mobile Apps, Interactive 3D WebGL, LMS &amp; Desktop Systems
 
 | System | Stack | Verified Delivery &amp; Architecture Highlights | Live Demo / Repo |
 | :--- | :--- | :--- | :--- |
-| **3D Interactive Portfolio** | `Next.js 16.2`, `React 19.2`, `Chibi3D`, `Three.js 0.185` | Procedural `18`-key mechanical keyboard + `16`-slot odometer, code-split **20 Hz co-op 3D arena** (`160` horde), 7-tier adaptive FPS, **`12` projects**, `16` certs &amp; Doodle CV | [Visit Live](https://abdulqader-alshihabi.github.io/) &middot; [Repo](https://github.com/Abdulqader-Alshihabi/Abdulqader-Alshihabi.github.io) |
+| **IU Mushaf (10 Qira'at)** | `Flutter 3.47.9`, `Dart 3.9`, `BLoC/Cubit`, `GetIt` | Redesigned &amp; modernized legacy graduation capstone into the **first institutional app supporting all 10 Qira'at (20 Riwayat)**: `604` QCF fonts, `7` live + `13` staged Riwayat, Shatibiyyah/Durrah proofs, `198` commits &amp; **`145` test suites** | [Architecture Showcase](https://github.com/Abdulqader-Alshihabi/iu-mushaf-showcase) |
+| **Iron Glass (Fitness App)** | `Flutter 3.47`, `Dart 3.13`, `SQLite`, `GLSL 460` | Offline-first Android/iOS gym tracker with custom GLSL Liquid Glass dock, deterministic 7-state progressive overload, `1,014` exercises (`20/20` Arabic search), **`99.8%` timer rebuild reduction**, `14` test suites &amp; APK/IPA CI | [Architecture Showcase](https://github.com/Abdulqader-Alshihabi/iron-glass-showcase) |
+| **3D Interactive Portfolio** | `Next.js 16.2`, `React 19.2`, `Chibi3D`, `Three.js 0.185` | Procedural `18`-key mechanical keyboard + `16`-slot odometer, code-split **20 Hz co-op 3D arena** (`160` horde), 7-tier adaptive FPS, **`13` projects**, `15` certs &amp; **3 targeted 1-page CVs** | [Visit Live](https://abdulqader-alshihabi.github.io/) &middot; [Repo](https://github.com/Abdulqader-Alshihabi/Abdulqader-Alshihabi.github.io) |
 | **LearnHub LMS** | `React 18.3`, `TS 5.8`, `TanStack Query v5`, `Supabase` | Enrollment-guarded private media (`21` tables, `6` buckets), 5-step authoring approval log, timed MCQ quizzes &amp; offline evaluator fallback | [Live Demo](https://abdulqader-alshihabi.github.io/LearningHub/) &middot; [Repo](https://github.com/Abdulqader-Alshihabi/LearningHub) |
 | **CineVault Movie App** | `Python 3`, `PyQt5 >= 5.15`, `SQLite3`, HTML5 Showcase | Zero-jitter `150x150` container avatar animations, optional SHA-256 / 1-click profiles, rollback-safe delete &amp; static web demo | [Web Demo](https://abdulqader-alshihabi.github.io/Movie-Organizer-Desktop-App/) &middot; [Repo](https://github.com/Abdulqader-Alshihabi/Movie-Organizer-Desktop-App) |
 
@@ -78,6 +80,6 @@
 
 **Ready to contribute immediately to engineering teams building reliable full-stack systems and production AI.**
 
-[Download CV (PDF)](https://abdulqader-alshihabi.github.io/me/cv.pdf) &nbsp;|&nbsp; [Interactive 3D Portfolio](https://abdulqader-alshihabi.github.io/) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/abdulqader-alshihabi-859b19260/) &nbsp;|&nbsp; [WhatsApp (+966 58 273 3968)](https://wa.me/966582733968) &nbsp;|&nbsp; `abdulqader.moh.2003@gmail.com`
+[Software CV (PDF)](https://abdulqader-alshihabi.github.io/me/Abdulqader_Alshihabi_Software_Engineer_CV.pdf) &nbsp;|&nbsp; [AI &amp; ML CV (PDF)](https://abdulqader-alshihabi.github.io/me/Abdulqader_Alshihabi_AI_Engineer_CV.pdf) &nbsp;|&nbsp; [Data Analyst CV (PDF)](https://abdulqader-alshihabi.github.io/me/Abdulqader_Alshihabi_Data_Analyst_CV.pdf) &nbsp;|&nbsp; [3D Portfolio](https://abdulqader-alshihabi.github.io/) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/abdulqader-alshihabi-859b19260/) &nbsp;|&nbsp; `abdulqader.moh.2003@gmail.com`
 
 </div>
